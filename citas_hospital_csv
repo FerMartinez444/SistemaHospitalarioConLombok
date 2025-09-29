@@ -1,0 +1,6 @@
+# Sistema de Gestión Hospitalaria - Exportación de Citas
+# Formato: DNI_Paciente,DNI_Medico,Numero_Sala,FechaHora,Costo,Estado,Observaciones
+# Fecha de exportación: 2025-09-29T19:46:06.088884600
+22222222,12345678,CARD-101,2025-09-30T09:00,15000.00,COMPLETADA,Paciente con hipertensión controlada. Continuar tratamiento actual.
+22222222,23456789,PED-201,2025-10-01T14:30,8000.00,EN_CURSO,Control rutinario - Crecimiento y desarrollo normales. Actualizar vacunas.
+33333333,34567890,TRAUMA-301,2025-10-02T10:15,12000.00,PROGRAMADA,Control post-fractura. Evaluar evolución de consolidación ósea.
